@@ -1,0 +1,100 @@
+{
+  "version": "v1",
+  "status": "validation_only",
+  "train_rows": 8833,
+  "train_last_time": "2020-02-08 16:06:47",
+  "validation_ids": [
+    "other/1",
+    "other/10",
+    "other/11",
+    "other/2",
+    "other/3",
+    "other/4",
+    "other/6",
+    "valve1/0",
+    "valve1/1",
+    "valve1/2",
+    "valve1/3",
+    "valve2/0"
+  ],
+  "n_validation": 13157,
+  "sensors": [
+    "Accelerometer1RMS",
+    "Accelerometer2RMS",
+    "Current",
+    "Pressure",
+    "Temperature",
+    "Thermocouple",
+    "Voltage",
+    "Volume Flow RateRMS"
+  ],
+  "feature_blocks": [
+    "raw",
+    "lag",
+    "rate",
+    "mean",
+    "sd",
+    "q25",
+    "delta"
+  ],
+  "feature_window_seconds": 10,
+  "gap_seconds": 5,
+  "model": {
+    "activation": "tanh",
+    "alpha": 0.0001,
+    "batch_size": "auto",
+    "beta_1": 0.9,
+    "beta_2": 0.999,
+    "early_stopping": false,
+    "epsilon": 1e-08,
+    "hidden_layer_sizes": [
+      28
+    ],
+    "learning_rate": "constant",
+    "learning_rate_init": 0.001,
+    "loss": "squared_error",
+    "max_fun": 15000,
+    "max_iter": 400,
+    "momentum": 0.9,
+    "n_iter_no_change": 12,
+    "nesterovs_momentum": true,
+    "power_t": 0.5,
+    "random_state": 42,
+    "shuffle": true,
+    "solver": "adam",
+    "tol": 0.0001,
+    "validation_fraction": 0.1,
+    "verbose": false,
+    "warm_start": false
+  },
+  "epochs": 83,
+  "weights": "weights.npz",
+  "calibration_seconds": 60,
+  "smooth_seconds": 15,
+  "calibration_floor_std_fraction": 0.1,
+  "clip": [
+    -100,
+    100
+  ],
+  "decision": {
+    "method": "Автоэнкодер",
+    "features": "Окно 10 с",
+    "params": "слой=28",
+    "k": 3,
+    "threshold": 0.5637764787566597,
+    "precision": 0.5821166472601512,
+    "recall": 0.9136673689793615,
+    "F1": 0.6807833696258156,
+    "AP": 0.8090911165764153,
+    "events": 7,
+    "delay_s": 2.0,
+    "p90_s": 133.60000000000008,
+    "false_per_h": 24.442684168835576,
+    "false_pct": 45.196333597374675
+  },
+  "source_sha256": {
+    "anomaly_detection.ipynb": "f7840744f81bff06013a5885786e74d58df2af7bd37000d8d4077420978b0266",
+    "requirements.txt": "82f36d606dfe50684f0bbafb0fbc852683f1ba61c9da0377b3ff465bb3c03101",
+    "data_manifest.json": "0f72841f292e335dfffdcd598e600f69a712e5295606b664832a8d28357a2986"
+  }
+}

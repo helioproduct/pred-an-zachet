@@ -1,0 +1,44 @@
+{
+  "method": {
+    "name": "norm_base_hyst",
+    "weights": "base",
+    "norm": true,
+    "smooth": false,
+    "adaptive": false,
+    "rule": "hyst"
+  },
+  "threshold": 3.75,
+  "weight_file": "results/v2/weights/base.npz",
+  "trained_on": 8833,
+  "validation": [
+    "other/1",
+    "other/10",
+    "other/11",
+    "other/2",
+    "other/3",
+    "other/4",
+    "other/6",
+    "valve1/0",
+    "valve1/1",
+    "valve1/2",
+    "valve1/3",
+    "valve2/0"
+  ],
+  "folds": 9,
+  "budget_pct": 20.0,
+  "window_seconds": 10,
+  "calibration_seconds": 60,
+  "tested_variants": 34,
+  "seed": 42,
+  "hashes": {
+    "scripts/experiments.py": "da3b54a134f402d2b23c595e0898f9aeb22e6e1f36baebe16d240b5c67c976d9",
+    "baselines/v1/replay.py": "a4b2310ef15bd7ce6ae8dc527037acd7627b5ed748f8fd062ac7c6a3a6757c5f",
+    "baselines/v1/config.json": "43107fb656740011e540f627d41d58b4535ffc6a6a8022826c1967c6a3d67faf",
+    "data_manifest.json": "0f72841f292e335dfffdcd598e600f69a712e5295606b664832a8d28357a2986",
+    "requirements.txt": "82f36d606dfe50684f0bbafb0fbc852683f1ba61c9da0377b3ff465bb3c03101",
+    "results/v2/protocol.md": "9d2e5b04539c599ec239d0bf090e874c32de29e824ba233944a07a3b920d8d2a",
+    "results/v2/cv.csv": "7ae1496b4686ea8988dd6b40e6a70876d573238d9a8bd6ffdf38c93059c4fa14",
+    "results/v2/cv_runs.csv": "f9191a0a48a2ffadfd8eab2332da70102fd2640fb382d38945327aa5f4422993",
+    "results/v2/weights/base.npz": "b2572deeda2e0290e406793e05a806150219b92b799d73bbee0598db600c49b6"
+  }
+}

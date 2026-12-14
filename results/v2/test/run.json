@@ -1,0 +1,34 @@
+{
+  "utc": "2026-12-17T17:26:29.652924+00:00",
+  "lock_sha256": "54a56bf818805e442f41073eea30a59dae5adf38b60311d83a7b6539f0086b9d",
+  "test_runs": [
+    "other/12",
+    "other/13",
+    "other/14",
+    "other/5",
+    "other/7",
+    "other/8",
+    "other/9",
+    "valve1/10",
+    "valve1/11",
+    "valve1/12",
+    "valve1/13",
+    "valve1/14",
+    "valve1/15",
+    "valve1/4",
+    "valve1/5",
+    "valve1/6",
+    "valve1/7",
+    "valve1/8",
+    "valve1/9",
+    "valve2/1",
+    "valve2/2",
+    "valve2/3"
+  ],
+  "status": "complete",
+  "output_sha256": {
+    "groups.csv": "c75d7f09af556dea9b4f53dc6f127ffd811cb718f544468b83c4c030de919ae5",
+    "runs.csv": "91cb9a030e1f851bc1377b8dcce972e5e30de820c4eaf609c8f7d64611675e3b",
+    "trace.csv.gz": "b28492f884621d887addcc1d50dc492fec097f47bd37ba92f0406a1a002813f5"
+  }
+}
